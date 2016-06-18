@@ -3,6 +3,8 @@ Sebagai orang yang cerdas kita pemilik smartphone harusnya pintar sebelum membel
 Adapun beberapa jenis case hp diantaranta adalah 
 
 * Softcase
-*
-*
-*
+* Hardcase
+* Pouch
+* Foliocase
+
+dan masih banyak lagi..,, tentunya beberapa tipe case tersebut memiliki karakteristik yang berbeda, dan materialnya pun berbeda, jelas harganya pun berbeda :). Setelah mengetahui jenis case tersebut , kamu sudah tahu akan membeli case yang mana yang paling sesuai dengan kebutuhan, setelah itu cari referensi sebanyaknya mengenai model case tersebut di web-web dan blog-blog 
